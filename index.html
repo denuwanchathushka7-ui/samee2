@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samee | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Samee<span>.</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <span class="greeting">Hello, I'm</span>
+        <h1 class="hero-title">Samee</h1>
+        <h2 class="hero-subtitle">I am a <span id="typing-text" class="gradient-text"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">
+          Building clean, responsive, and modern web experiences with passion and creativity.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="glow-circle">
+          <i class="fas fa-code"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+      <div class="about-grid reveal">
+        <div class="about-img-box">
+          <img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?auto=format&fit=crop&w=600&q=80" alt="Samee Workspace" />
+        </div>
+        <div class="about-text">
+          <h3>Creative Web Developer</h3>
+          <p>
+            Hi! I'm Samee. I enjoy turning ideas into interactive websites with clean layouts, smooth animations, and great user experience.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h4>10+</h4>
+              <p>Projects</p>
+            </div>
+            <div class="stat-card">
+              <h4>02+</h4>
+              <p>Years Coding</p>
+            </div>
+            <div class="stat-card">
+              <h4>100%</h4>
+              <p>Commitment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+      <div class="skills-grid reveal">
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-html5" style="color: #e34c26;"></i>
+            <h3>HTML5</h3>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-css3-alt" style="color: #264de4;"></i>
+            <h3>CSS3</h3>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-js" style="color: #f0db4f;"></i>
+            <h3>JavaScript</h3>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 82%;"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-git-alt" style="color: #f1502f;"></i>
+            <h3>Git & GitHub</h3>
+          </div>
+          <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Projects</span></h2>
+      <div class="filter-buttons reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+      <div class="projects-grid reveal">
+        <div class="project-card" data-category="web">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Web Project" />
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Portfolio Template</h3>
+            <p>Responsive personal portfolio website with dark and light themes.</p>
+            <div class="project-links">
+              <a href="#home"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="design">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=600&q=80" alt="Design Project" />
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>UI</span><span>Layout</span></div>
+            <h3>Modern Brand Card</h3>
+            <p>Clean card UI showcase with smooth hover effects and color harmony.</p>
+            <div class="project-links">
+              <a href="#projects"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="web">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="JS App" />
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>JavaScript</span><span>DOM</span></div>
+            <h3>Interactive UI Kit</h3>
+            <p>Dynamic interface components built using pure vanilla JavaScript.</p>
+            <div class="project-links">
+              <a href="#skills"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title reveal">Contact <span class="gradient-text">Samee</span></h2>
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>Send a message for collaborations, projects, or general inquiries.</p>
+          <div class="social-links">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 <strong>Samee</strong>. All rights reserved.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+          
